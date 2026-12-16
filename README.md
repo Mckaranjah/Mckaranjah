@@ -16,7 +16,7 @@ Building practical tools that solve real-world problems through Python, automati
 - [**Live Weather**](https://github.com/Mckaranjah/Live_weather_tool) — A browser-based live weather app using Open-Meteo, with city search and detailed temperature, humidity, wind, and precipitation results.
 - [**smp-tracker**](https://github.com/Mckaranjah/smp-tracker) — A daily fitness tracker that uses a Random Forest model to predict step-goal achievement, provide a confidence score and coaching message, and export weekly summaries.
 - [**Travel Weather Tool**](https://github.com/Mckaranjah/Travel-weather-tool) — A Python travel companion that combines OpenWeather and REST Countries data, reports city conditions, and saves raw weather responses for later use.
-- [**Browser Coach**](https://github.com/Mckaranjah/browser-coach) — A client-side JavaScript prediction and coaching tool that runs entirely in the browser using DOM and Fetch API capabilities.
+- [**Crypto Price Tool**](https://github.com/Mckaranjah/Crypto-price-tool) — Fetches the latest Bitcoin, Ethereum, and Solana prices in USD from CoinGecko, with 24-hour percentage changes.
 
 ## Tech Stack
 
