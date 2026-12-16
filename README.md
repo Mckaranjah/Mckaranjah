@@ -12,10 +12,10 @@ Building practical tools that solve real-world problems through Python, automati
 
 ## Featured Projects
 
-- [**Travel Weather Tool**](https://github.com/Mckaranjah/Travel-weather-tool) — Combines OpenWeather and REST Countries data to provide live city weather and country details, with JSON response export.
-- [**Currency Exchange Tool**](https://github.com/Mckaranjah/Currency-exchange-tool) — Converts Kenyan shillings to US dollars using live ExchangeRate-API data and a secure environment-based API key setup.
-- [**Cryptocurrency Price Tool**](https://github.com/Mckaranjah/Crypto-price-tool) — Fetches live Bitcoin, Ethereum, and Solana prices and 24-hour changes from the CoinGecko API.
+- [**Kenyan Business Currency Tracker**](https://github.com/Mckaranjah/Currency-tracker-tool) — Converts Kenyan-shilling prices into USD, EUR, and GBP using live ExchangeRate-API data and environment-based API credentials.
+- [**Live Weather**](https://github.com/Mckaranjah/Live_weather_tool) — A browser-based live weather app using Open-Meteo, with city search and detailed temperature, humidity, wind, and precipitation results.
 - [**smp-tracker**](https://github.com/Mckaranjah/smp-tracker) — A daily fitness tracker that uses a Random Forest model to predict step-goal achievement, provide a confidence score and coaching message, and export weekly summaries.
+- [**API Dashboard**](https://github.com/Mckaranjah/api-dashboard) — A FastAPI dashboard that collects live data from multiple endpoints, groups results by protocol, and exports JSON reports.
 - [**Browser Coach**](https://github.com/Mckaranjah/browser-coach) — A client-side JavaScript prediction and coaching tool that runs entirely in the browser using DOM and Fetch API capabilities.
 
 ## Tech Stack
